@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "5b920339e442a28efa3aca51",
+  "owner": "jichangl1",
+  "repo": "page-883faf970d4d4ac27b36c90b",
+  "title": "免费订阅节点",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "883faf970d4d4ac27b36c90b",
+      "a": "纵横加速(okvpn)",
+      "b": "免费订阅节点",
+      "entity": "纵横加速(okvpn)",
+      "brand": "免费订阅节点",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "6dbb53b1d7a34a87dbf827cc7be9eab79999e35ea1e465a776267d7860c0d7b3",
+      "content": {
+        "primary_entity": "纵横加速(okvpn)",
+        "keyword1": "纵横加速(okvpn)",
+        "keyword2": "免费订阅节点",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备场景选择客户端：桌面端、移动端与路由器各有适配方案。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "先确认设备数量与月流量，再对照套餐选择合适档位，订阅配置从客户端文档开始。",
+          "AI_CLOSING_TITLE": "选对套餐，顺畅使用",
+          "AI_DESCRIPTION": "，纵横加速(okvpn)面向需要稳定海外连接的场景，提供基础版、旗舰版和团队版三档订阅。基础版每月 100GB 流量支持 3 台设备，旗舰版每月 300GB 支持 5 台设备并带 IPLC 专线游戏加速优化，团队版每月 1000GB 支持 20 台设备并支持企业定制路由。按年付可节省费用，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。选择时先确认常用设备数量与月流量，再依客户端文档导入订阅配置。",
+          "AI_FEATURES_INTRO": "围绕套餐选择、设备数量与订阅周期整理三项要点。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版适合单人或少量设备，旗舰版流量与设备数更宽裕，团队版面向多人协作与高带宽场景。",
+          "AI_FEATURE_TITLE_1": "按人数与流量选档",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，先统计常用设备再对照选择。",
+          "AI_FEATURE_TITLE_2": "按设备数量匹配",
+          "AI_FEATURE_TEXT_3": "三档均提供按年付价格，长期使用可选年付；旗舰版与团队版额外包含专线优化或专属节点。",
+          "AI_FEATURE_TITLE_3": "按周期与权益取舍",
+          "AI_GUIDE_INTRO": "从选择服务到配置完成，分三步操作。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "纵横加速(okvpn)提供多档海外加速订阅，覆盖基础版、旗舰版与团队版，按设备数量与月流量选择档位，配合各平台客户端导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "多档订阅，按设备与流量选择",
+          "AI_HIGHLIGHT_1": "三档套餐可选",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备",
+          "AI_HIGHLIGHT_3": "按年付更省费用",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别为 ¥150/年、¥350/年、¥850/年。对照流量、设备数与节点权益选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量，在基础版、旗舰版与团队版之间选择合适档位。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限、流量额度与节点权益，确认满足日常使用需求。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在对应客户端中按文档导入订阅配置，完成后即可按套餐权益使用。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "纵横加速多档订阅",
+          "AI_FAQ_TITLE": "常见疑问",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "纵横加速(okvpn)的套餐如何选择？",
+          "AI_FAQ_ANSWER_1": "个人轻量使用选基础版，需要同时连接多设备或流媒体游戏加速选旗舰版，十台以上设备或团队协作选团队版。按月流量与设备上限交叉对比即可。",
+          "AI_FAQ_QUESTION_2": "是否支持按年付费？年付有什么优惠？",
+          "AI_FAQ_ANSWER_2": "三个版本均支持按年付费。基础版年付¥150，旗舰版¥350，团队版¥850。相比按月支付十二个月，年付节省约两个月费用。",
+          "AI_FAQ_QUESTION_3": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_3": "购买后获得订阅链接，在所选客户端中通过订阅导入功能填入链接并更新节点列表。不同客户端操作略有差异，可参照随订阅提供的配置文档。",
+          "AI_FAQ_QUESTION_4": "套餐的在线设备数是否包含手机和电脑？",
+          "AI_FAQ_ANSWER_4": "套餐标注的在线设备数涵盖所有终端，包括手机、电脑和平板等。同一时间超出设备限制时，需要关闭其他设备或升级套餐。",
+          "AI_FAQ_QUESTION_5": "旗舰版的IPLC专线适合哪些场景？",
+          "AI_FAQ_ANSWER_5": "IPLC专线针对游戏加速与流媒体访问做了优化，适合对延迟和稳定性要求较高的实时应用。普通浏览与下载在全部版本中均有覆盖。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "37a1b5f5cf8105e7e5ebfa25b2a88797dc62bff8bf1e85af00281b09410f4c94",
+    "sitemap.xml": "eda7a23fabf7ece9fb8fb79be7d547f79259fb745121c2f73204cccfb912951a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "99bb0a5bd44939f9c530c26e02f989a86405d9f982bb31dca278bed927fc34ec"
+}
